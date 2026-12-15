@@ -15,6 +15,7 @@
 [![E2E](https://img.shields.io/badge/validate__e2e.sh-16%2F16%20checks-brightgreen?style=flat-square)](validate_e2e.sh)
 [![RDKit](https://img.shields.io/badge/RDKit-real-8B939F?style=flat-square)](https://www.rdkit.org)
 [![BioEmu](https://img.shields.io/badge/BioEmu-real%20GPU%20run-FF9900?style=flat-square)](https://github.com/microsoft/bioemu)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDRoMTF2MmgtMTF6TTQgOWgxNnYyaC0xNnpNNCAxNGgxNnYyaC0xNnpNNCAxOWgxMXYyaC0xMXoiLz48L3N2Zz4=&logoColor=white)](https://deepwiki.com/Keerthivasan-Venkitajalam/ConforM)
 
 <br/>
 
